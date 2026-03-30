@@ -1,0 +1,1216 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-02-27T13:53:00-05:00",
+  "categories": {
+    "system": {
+      "description": "Heart/Brain status indicators for system bar and onboarding",
+      "license": "Custom (generated)",
+      "assets": {
+        "heart-32": {
+          "file": "/sprites/heart-32.png",
+          "type": "spritesheet",
+          "tileSize": 32,
+          "width": 192,
+          "height": 32,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "frames": 6,
+          "tags": [
+            "indicator",
+            "animated",
+            "status-bar",
+            "onboarding"
+          ]
+        },
+        "heart-strip": {
+          "file": "/sprites/heart-strip.png",
+          "type": "spritesheet",
+          "tileSize": 32,
+          "width": 294,
+          "height": 62,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "frames": 9,
+          "tags": [
+            "indicator",
+            "animated",
+            "status-bar",
+            "onboarding"
+          ]
+        },
+        "brain-32": {
+          "file": "/sprites/brain-32.png",
+          "type": "spritesheet",
+          "tileSize": 32,
+          "width": 192,
+          "height": 32,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "frames": 6,
+          "tags": [
+            "indicator",
+            "animated",
+            "status-bar",
+            "onboarding"
+          ]
+        },
+        "brain-strip": {
+          "file": "/sprites/brain-strip.png",
+          "type": "spritesheet",
+          "tileSize": 32,
+          "width": 192,
+          "height": 32,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "frames": 6,
+          "tags": [
+            "indicator",
+            "animated",
+            "status-bar",
+            "onboarding"
+          ]
+        }
+      }
+    },
+    "office": {
+      "description": "Modern office furniture and items (LPC style)",
+      "source": "ElizaWy/LPC",
+      "license": "OGA-BY 3.0 / CC-BY 3.0+",
+      "url": "https://github.com/ElizaWy/LPC",
+      "assets": {
+        "bin": {
+          "file": "/sprites/office/bin.png",
+          "type": "sprite",
+          "width": 192,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "small",
+            "rotatable"
+          ],
+          "zones": [
+            "any"
+          ]
+        },
+        "cabinet": {
+          "file": "/sprites/office/cabinet.png",
+          "type": "sprite",
+          "width": 224,
+          "height": 288,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "storage",
+            "large"
+          ],
+          "zones": [
+            "executive",
+            "bullpen"
+          ]
+        },
+        "chair-office": {
+          "file": "/sprites/office/chair-office.png",
+          "type": "sprite",
+          "width": 96,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "seating",
+            "rotatable"
+          ],
+          "zones": [
+            "any"
+          ]
+        },
+        "coffee-maker": {
+          "file": "/sprites/office/coffee-maker.png",
+          "type": "sprite",
+          "width": 96,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "appliance",
+            "small",
+            "breakroom"
+          ],
+          "zones": [
+            "breakroom",
+            "kitchen"
+          ]
+        },
+        "copier": {
+          "file": "/sprites/office/copier.png",
+          "type": "sprite",
+          "width": 96,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "appliance",
+            "large",
+            "office"
+          ],
+          "zones": [
+            "bullpen",
+            "hallway"
+          ]
+        },
+        "desk": {
+          "file": "/sprites/office/desk.png",
+          "type": "sprite",
+          "width": 256,
+          "height": 192,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "workspace",
+            "large"
+          ],
+          "zones": [
+            "executive",
+            "bullpen",
+            "reception"
+          ]
+        },
+        "lamp": {
+          "file": "/sprites/office/lamp.png",
+          "type": "sprite",
+          "width": 256,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "lighting",
+            "small",
+            "desk"
+          ],
+          "zones": [
+            "executive",
+            "bullpen"
+          ]
+        },
+        "laptop": {
+          "file": "/sprites/office/laptop.png",
+          "type": "sprite",
+          "width": 128,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "tech",
+            "small",
+            "workspace",
+            "animated"
+          ],
+          "zones": [
+            "executive",
+            "bullpen",
+            "server-room"
+          ]
+        },
+        "paintings": {
+          "file": "/sprites/office/paintings.png",
+          "type": "sprite",
+          "width": 192,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "decor",
+            "wall",
+            "art"
+          ],
+          "zones": [
+            "executive",
+            "lobby",
+            "conference"
+          ]
+        },
+        "papers": {
+          "file": "/sprites/office/papers.png",
+          "type": "sprite",
+          "width": 96,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "prop",
+            "small",
+            "desk"
+          ],
+          "zones": [
+            "executive",
+            "bullpen"
+          ]
+        },
+        "phones": {
+          "file": "/sprites/office/phones.png",
+          "type": "sprite",
+          "width": 128,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "tech",
+            "small",
+            "rotatable"
+          ],
+          "zones": [
+            "executive",
+            "bullpen",
+            "reception"
+          ]
+        },
+        "planter": {
+          "file": "/sprites/office/planter.png",
+          "type": "sprite",
+          "width": 160,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "decor",
+            "medium",
+            "nature"
+          ],
+          "zones": [
+            "lobby",
+            "hallway",
+            "breakroom"
+          ]
+        },
+        "posters": {
+          "file": "/sprites/office/posters.png",
+          "type": "sprite",
+          "width": 160,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "decor",
+            "wall"
+          ],
+          "zones": [
+            "bullpen",
+            "breakroom"
+          ]
+        },
+        "shelf": {
+          "file": "/sprites/office/shelf.png",
+          "type": "sprite",
+          "width": 224,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "storage",
+            "medium"
+          ],
+          "zones": [
+            "executive",
+            "bullpen",
+            "server-room"
+          ]
+        },
+        "sofa-b": {
+          "file": "/sprites/office/sofa-b.png",
+          "type": "sprite",
+          "width": 192,
+          "height": 256,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "seating",
+            "large",
+            "breakroom"
+          ],
+          "zones": [
+            "breakroom",
+            "lobby"
+          ]
+        },
+        "sofa": {
+          "file": "/sprites/office/sofa.png",
+          "type": "sprite",
+          "width": 128,
+          "height": 256,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "seating",
+            "large",
+            "breakroom"
+          ],
+          "zones": [
+            "breakroom",
+            "lobby"
+          ]
+        },
+        "table": {
+          "file": "/sprites/office/table.png",
+          "type": "sprite",
+          "width": 128,
+          "height": 192,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "furniture",
+            "workspace",
+            "medium",
+            "rotatable"
+          ],
+          "zones": [
+            "conference",
+            "breakroom"
+          ]
+        },
+        "tv": {
+          "file": "/sprites/office/tv.png",
+          "type": "sprite",
+          "width": 448,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "tech",
+            "large",
+            "animated",
+            "screen"
+          ],
+          "zones": [
+            "conference",
+            "breakroom",
+            "lobby"
+          ]
+        },
+        "vending": {
+          "file": "/sprites/office/vending.png",
+          "type": "sprite",
+          "width": 192,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "appliance",
+            "large",
+            "breakroom"
+          ],
+          "zones": [
+            "breakroom"
+          ]
+        },
+        "wall-lights": {
+          "file": "/sprites/office/wall-lights.png",
+          "type": "sprite",
+          "width": 192,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "lighting",
+            "wall"
+          ],
+          "zones": [
+            "any"
+          ]
+        },
+        "water-cooler": {
+          "file": "/sprites/office/water-cooler.png",
+          "type": "sprite",
+          "width": 128,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA",
+          "tags": [
+            "appliance",
+            "medium",
+            "breakroom"
+          ],
+          "zones": [
+            "breakroom",
+            "hallway"
+          ]
+        }
+      }
+    },
+    "tiles": {
+      "description": "Floor and wall tile patterns (LPC style, seamless tiling)",
+      "source": "ElizaWy/LPC",
+      "license": "OGA-BY 3.0 / CC-BY 3.0+",
+      "assets": {
+        "adobe-brick-wall": {
+          "file": "/sprites/tiles/adobe-brick-wall.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 128,
+          "height": 192,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "adobe-stucco-wall": {
+          "file": "/sprites/tiles/adobe-stucco-wall.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 256,
+          "height": 160,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "brick-wall-a": {
+          "file": "/sprites/tiles/brick-wall-a.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 192,
+          "height": 288,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "brick-wall-b": {
+          "file": "/sprites/tiles/brick-wall-b.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 384,
+          "height": 288,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "brick-wall-block-edging": {
+          "file": "/sprites/tiles/brick-wall-block-edging.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 192,
+          "height": 288,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "cutawayoverlay": {
+          "file": "/sprites/tiles/cutawayoverlay.png",
+          "type": "tile",
+          "surface": "overlay",
+          "tiling": true,
+          "width": 96,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "diamond-tile-a": {
+          "file": "/sprites/tiles/diamond-tile-a.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 256,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "diamond-tile-b": {
+          "file": "/sprites/tiles/diamond-tile-b.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 288,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "diamond-tile-c": {
+          "file": "/sprites/tiles/diamond-tile-c.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 128,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "diamond-wallpaper": {
+          "file": "/sprites/tiles/diamond-wallpaper.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 1152,
+          "height": 1280,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "drywall": {
+          "file": "/sprites/tiles/drywall.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 224,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "floral-carpet-a": {
+          "file": "/sprites/tiles/floral-carpet-a.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 1120,
+          "height": 384,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "floral-carpet-b": {
+          "file": "/sprites/tiles/floral-carpet-b.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 1120,
+          "height": 512,
+          "hasAlpha": false,
+          "mode": "P"
+        },
+        "floral-wallpaper-a": {
+          "file": "/sprites/tiles/floral-wallpaper-a.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 960,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "floral-wallpaper-b": {
+          "file": "/sprites/tiles/floral-wallpaper-b.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 192,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "geometric-carpet-a": {
+          "file": "/sprites/tiles/geometric-carpet-a.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 2016,
+          "height": 672,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "geometric-carpet-b": {
+          "file": "/sprites/tiles/geometric-carpet-b.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 2016,
+          "height": 672,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "geometric-carpet-c": {
+          "file": "/sprites/tiles/geometric-carpet-c.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 288,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "grainy-plain-wall": {
+          "file": "/sprites/tiles/grainy-plain-wall.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 576,
+          "height": 384,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "gritty-dirt": {
+          "file": "/sprites/tiles/gritty-dirt.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 64,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "half-wall-paneling-a": {
+          "file": "/sprites/tiles/half-wall-paneling-a.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 288,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "herringbone-a": {
+          "file": "/sprites/tiles/herringbone-a.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 96,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "jagged-stone-walls": {
+          "file": "/sprites/tiles/jagged-stone-walls.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 192,
+          "height": 288,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "molding": {
+          "file": "/sprites/tiles/molding.png",
+          "type": "tile",
+          "surface": "trim",
+          "tiling": true,
+          "width": 192,
+          "height": 288,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "painted-walls": {
+          "file": "/sprites/tiles/painted-walls.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 1536,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "panels-a": {
+          "file": "/sprites/tiles/panels-a.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 96,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "siding-plain": {
+          "file": "/sprites/tiles/siding-plain.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 1600,
+          "height": 384,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "striped-wallpaper-a": {
+          "file": "/sprites/tiles/striped-wallpaper-a.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 1056,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "striped-wallpaper-b": {
+          "file": "/sprites/tiles/striped-wallpaper-b.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 1056,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "striped-wallpaper-c": {
+          "file": "/sprites/tiles/striped-wallpaper-c.png",
+          "type": "tile",
+          "surface": "wall",
+          "tiling": true,
+          "width": 1152,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "subfloor": {
+          "file": "/sprites/tiles/subfloor.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 96,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "tile-a": {
+          "file": "/sprites/tiles/tile-a.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 96,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "tile-b": {
+          "file": "/sprites/tiles/tile-b.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 128,
+          "height": 128,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "tile-c": {
+          "file": "/sprites/tiles/tile-c.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 128,
+          "height": 256,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "wood-floor-a": {
+          "file": "/sprites/tiles/wood-floor-a.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 160,
+          "height": 192,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "wood-floor-b": {
+          "file": "/sprites/tiles/wood-floor-b.png",
+          "type": "tile",
+          "surface": "floor",
+          "tiling": true,
+          "width": 64,
+          "height": 32,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        }
+      }
+    },
+    "lab": {
+      "description": "Laboratory/sci-fi tileset \u2014 tech environments",
+      "source": "marceles (Land of Pixels)",
+      "license": "CC-BY 4.0",
+      "url": "https://opengameart.org/content/laboratory-tileset-pixelart-16px",
+      "assets": {
+        "400Aanimated": {
+          "file": "/sprites/lab/400Aanimated.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "scene"
+          ],
+          "desc": "Animated lab scene A",
+          "width": 800,
+          "height": 800,
+          "frames": 8,
+          "sizeBytes": 128519
+        },
+        "400Banimated": {
+          "file": "/sprites/lab/400Banimated.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "scene"
+          ],
+          "desc": "Animated lab scene B",
+          "width": 800,
+          "height": 800,
+          "frames": 5,
+          "sizeBytes": 68380
+        },
+        "400Canimated": {
+          "file": "/sprites/lab/400Canimated.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "scene"
+          ],
+          "desc": "Animated lab scene C (largest)",
+          "width": 800,
+          "height": 800,
+          "frames": 8,
+          "sizeBytes": 411458
+        },
+        "400Danimated": {
+          "file": "/sprites/lab/400Danimated.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "scene"
+          ],
+          "desc": "Animated lab scene D",
+          "width": 800,
+          "height": 800,
+          "frames": 8,
+          "sizeBytes": 52913
+        },
+        "LabFitting01": {
+          "file": "/sprites/lab/LabFitting01.png",
+          "type": "example",
+          "tags": [
+            "reference"
+          ],
+          "desc": "Example assembled lab scene",
+          "width": 912,
+          "height": 544,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "doorsA": {
+          "file": "/sprites/lab/doorsA.png",
+          "type": "sprite",
+          "tags": [
+            "door",
+            "animated"
+          ],
+          "desc": "Lab door type A frames",
+          "width": 400,
+          "height": 400,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "doorsB": {
+          "file": "/sprites/lab/doorsB.png",
+          "type": "sprite",
+          "tags": [
+            "door",
+            "animated"
+          ],
+          "desc": "Lab door type B frames",
+          "width": 400,
+          "height": 400,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "doors_laboratory": {
+          "file": "/sprites/lab/doors_laboratory.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "door"
+          ],
+          "desc": "Door animation demo",
+          "width": 800,
+          "height": 800,
+          "frames": 8,
+          "sizeBytes": 60651
+        },
+        "fireMouth": {
+          "file": "/sprites/lab/fireMouth.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "fire"
+          ],
+          "desc": "Pipe fire effect demo",
+          "width": 231,
+          "height": 225,
+          "frames": 28,
+          "sizeBytes": 16587
+        },
+        "lab-npcs": {
+          "file": "/sprites/lab/lab-npcs.png",
+          "type": "spritesheet",
+          "tags": [
+            "character",
+            "npc",
+            "animated"
+          ],
+          "desc": "3 lab NPCs with 4-direction walk animations",
+          "width": 304,
+          "height": 192,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "labFetusAnimation": {
+          "file": "/sprites/lab/labFetusAnimation.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "tube"
+          ],
+          "desc": "Specimen tube animation",
+          "width": 144,
+          "height": 288,
+          "frames": 10,
+          "sizeBytes": 5299
+        },
+        "lightBulbSmallAnimation": {
+          "file": "/sprites/lab/lightBulbSmallAnimation.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "light"
+          ],
+          "desc": "Small bulb animation demo",
+          "width": 48,
+          "height": 144,
+          "frames": 8,
+          "sizeBytes": 1888
+        },
+        "lightingBulb": {
+          "file": "/sprites/lab/lightingBulb.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "energy"
+          ],
+          "desc": "Energy orb animation demo",
+          "width": 272,
+          "height": 324,
+          "frames": 36,
+          "sizeBytes": 43558
+        },
+        "spriteSheet_fireEffect03_42x52": {
+          "file": "/sprites/lab/spriteSheet_fireEffect03_42x52.png",
+          "type": "spritesheet",
+          "tags": [
+            "effect",
+            "fire",
+            "animated"
+          ],
+          "desc": "Pipe fire effect",
+          "frameSize": "42x52",
+          "width": 252,
+          "height": 312,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "spriteSheet_lightBulbSmallAnimation_32x32": {
+          "file": "/sprites/lab/spriteSheet_lightBulbSmallAnimation_32x32.png",
+          "type": "spritesheet",
+          "tags": [
+            "effect",
+            "light",
+            "animated"
+          ],
+          "desc": "Small light bulb animation",
+          "frameSize": "32x32",
+          "width": 256,
+          "height": 32,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "spriteSheet_lightingBulb02_136x146": {
+          "file": "/sprites/lab/spriteSheet_lightingBulb02_136x146.png",
+          "type": "spritesheet",
+          "tags": [
+            "effect",
+            "light",
+            "animated",
+            "energy"
+          ],
+          "desc": "Large energy orb/bulb effect",
+          "frameSize": "136x146",
+          "width": 816,
+          "height": 876,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "spriteSheet_tiledLiquids_32x32": {
+          "file": "/sprites/lab/spriteSheet_tiledLiquids_32x32.png",
+          "type": "spritesheet",
+          "tags": [
+            "effect",
+            "liquid",
+            "animated"
+          ],
+          "desc": "Animated liquid tile (3 colors)",
+          "frameSize": "32x32",
+          "width": 512,
+          "height": 96,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "tiledLiquids": {
+          "file": "/sprites/lab/tiledLiquids.gif",
+          "type": "gif-animation",
+          "tags": [
+            "example",
+            "liquid"
+          ],
+          "desc": "Liquid tile animation demo",
+          "width": 160,
+          "height": 240,
+          "frames": 8,
+          "sizeBytes": 44014
+        },
+        "tilesFloor32": {
+          "file": "/sprites/lab/tilesFloor32.png",
+          "type": "tileset",
+          "tags": [
+            "floor"
+          ],
+          "desc": "4 floor types at 32px",
+          "width": 352,
+          "height": 576,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "tilesStuff": {
+          "file": "/sprites/lab/tilesStuff.png",
+          "type": "tileset",
+          "tags": [
+            "furniture",
+            "machinery",
+            "screens",
+            "pipes",
+            "hazard",
+            "numbers"
+          ],
+          "desc": "Main object tileset \u2014 desks, monitors, server racks, energy orbs, tubes, hazard stripes, numbers 0-9",
+          "width": 1184,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "tilesWalls": {
+          "file": "/sprites/lab/tilesWalls.png",
+          "type": "tileset",
+          "tags": [
+            "wall"
+          ],
+          "desc": "3 wall types + doors at 32px",
+          "width": 384,
+          "height": 512,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        }
+      }
+    },
+    "effects": {
+      "description": "Animation effects \u2014 fire, water, particles",
+      "assets": {
+        "campfire": {
+          "file": "/sprites/effects/campfire.png",
+          "type": "spritesheet",
+          "source": "ElizaWy/LPC",
+          "license": "OGA-BY 3.0",
+          "tags": [
+            "fire",
+            "animated"
+          ],
+          "desc": "Campfire animation (2-4 frames)",
+          "tileSize": 64,
+          "width": 128,
+          "height": 64,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "fire": {
+          "file": "/sprites/effects/fire.png",
+          "type": "spritesheet",
+          "source": "OpenGameArt",
+          "license": "CC0",
+          "tags": [
+            "fire",
+            "animated",
+            "large"
+          ],
+          "desc": "Large fire sprite sheet",
+          "width": 437,
+          "height": 438,
+          "hasAlpha": false,
+          "mode": "RGB"
+        },
+        "pixel-effects-pack": {
+          "file": "/sprites/effects/pixel-effects-pack.png",
+          "type": "spritesheet",
+          "source": "OpenGameArt",
+          "license": "CC0",
+          "tags": [
+            "particle",
+            "generic"
+          ],
+          "desc": "Generic pixel effects",
+          "width": 64,
+          "height": 64,
+          "hasAlpha": false,
+          "mode": "RGB"
+        },
+        "ripple": {
+          "file": "/sprites/effects/ripple.png",
+          "type": "spritesheet",
+          "source": "ElizaWy/LPC",
+          "license": "OGA-BY 3.0",
+          "tags": [
+            "water",
+            "animated"
+          ],
+          "desc": "Water ripple animation",
+          "width": 128,
+          "height": 32,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        },
+        "splash": {
+          "file": "/sprites/effects/splash.png",
+          "type": "spritesheet",
+          "source": "ElizaWy/LPC",
+          "license": "OGA-BY 3.0",
+          "tags": [
+            "water",
+            "animated"
+          ],
+          "desc": "Water splash animation",
+          "width": 384,
+          "height": 32,
+          "hasAlpha": true,
+          "mode": "RGBA"
+        }
+      }
+    },
+    "agents": {
+      "description": "Generated agent character sprites (576x256, LPC format)",
+      "source": "Generated via lpc_compositor.go / ElizaWy hybrid",
+      "license": "OGA-BY 3.0 (base assets)",
+      "format": {
+        "sheetSize": "576x256",
+        "frameSize": "64x64",
+        "layout": "9 cols x 4 rows (up/left/down/right)",
+        "portrait": "Row 2 (down-facing), col 0, 64x64"
+      },
+      "generatorLayers": [
+        "body",
+        "eyes",
+        "nose",
+        "hair",
+        "torso",
+        "legs",
+        "feet"
+      ],
+      "lpcAssetsPath": {
+        "elizaWy": "/data/lpc-eliza/",
+        "legacy": "/data/lpc/"
+      },
+      "outputPath": "/data/sprites/{agent_id}.png",
+      "note": "Sprites generated at agent creation time. DB stores appearance JSON. Can regenerate from appearance data.",
+      "assets": "(dynamic \u2014 one per agent, stored in /data/sprites/)"
+    }
+  },
+  "totalAssets": 87
+}
